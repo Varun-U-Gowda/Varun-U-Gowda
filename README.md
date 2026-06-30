@@ -27,11 +27,13 @@ spatial transcriptomics, and scalable genomics pipelines.
 ### Background
 
 **Computational Biologist — Theomics International**
+
 Delivered end-to-end multi-omics analyses across 30+ 
 client and research projects spanning RNA-seq, WGS, 
 metagenomics, ChIP-seq, and miRNA-seq.
 
 **Bioinformatics Research Assistant — Brigham and Women's Hospital - Cox Lab**
+
 Analyzed microglial transcriptomics in Alzheimer's disease 
 mouse models using bulk RNA-seq, DESeq2, quality control, 
 pathway analysis, and biological interpretation.
