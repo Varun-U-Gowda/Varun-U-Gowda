@@ -1,16 +1,45 @@
-## Hi there 👋
+## Hi, I'm Varun
 
-<!--
-**Varun-U-Gowda/Varun-U-Gowda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational biologist focused on building reproducible 
+omics workflows that turn sequencing data into 
+interpretable biological and translational insights.
 
-Here are some ideas to get you started:
+I work across single-cell RNA-seq, spatial transcriptomics, 
+RNA+ATAC multiome, and bulk RNA-seq using Python, R, 
+and reproducible workflow principles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My GitHub highlights end-to-end projects in tumour 
+microenvironment analysis, microglial regulatory genomics, 
+spatial transcriptomics, and scalable genomics pipelines.
+
+---
+
+### Technical Focus
+
+- Single-cell and single-nucleus RNA-seq analysis
+- Spatial transcriptomics and tissue microenvironment analysis
+- RNA+ATAC multiome and regulatory genomics
+- Bulk RNA-seq differential expression and pathway analysis
+- Reproducible pipeline development in Python, R, Git, and Nextflow
+
+---
+
+### Background
+
+**Computational Biologist — Theomics International**
+Delivered end-to-end multi-omics analyses across 30+ 
+client and research projects spanning RNA-seq, WGS, 
+metagenomics, ChIP-seq, and miRNA-seq.
+
+**Bioinformatics Research Assistant — Brigham and Women's Hospital - Cox Lab**
+Analyzed microglial transcriptomics in Alzheimer's disease 
+mouse models using bulk RNA-seq, DESeq2, quality control, 
+pathway analysis, and biological interpretation.
+
+**M.S. Bioinformatics — Northeastern University**
+
+---
+
+### Connect
+
+[LinkedIn](www.linkedin.com/in/varun-u-gowda) · [Portfolio](https://varun-u-gowda.github.io/varun-portfolio/)
